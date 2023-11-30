@@ -1,5 +1,17 @@
-Smartphones are ideal for promoting physical activity. According to financial times, "More Americans are using Apple's iPhone than Android smartphones". because iPhone has better hardware and software integration, and they are easier phone to use it. Thus, our company will work with the Apple INC by making our videogame product compatible with the iPhone. 
+## Core Values
 
-20% of our company's startup fund is from the US CDC (Center of Disease Control). It is obvious that regular physical activity can help people improve their brain health and reduce the risk of disease. Due to this, the CDC has a key role in promoting physical activity. So, our company has a great plan to work with them by using the CDC logo for our video games to encourage our people to do activities or exercise to keep them healthy. We also add partner investor ‘Bryant Stibel: https://askforfunding.com/investor/bryant-stibel-investments’ to cover the remaining startup funds. The reason we chose this company as our partner is because of their strong financial support for companies focused on technology and sports.
+Providing entertaining and engaging content that promotes physical health. We want our games and products to be easily picked up and help the user be motivated to progress in the game while exercising. We want to be the leading game development studio that helps the player have fun while also exercising their bodies. As a game development company we also value transparency with our playerbase so we will integrate monthly blog posts to inform fans and players with our goals and future ideas. There will be several opportunities for them to also provide meaningful feedback for features that need to be added or existing features that need to be fixed.
 
-Social networks such as Facebook, Twitter, YouTube, and Discord are pillars of the marketing strategy at our company. The company will create social network accounts and use these to communicate, build interest, create awareness, promote the product to targeted markets, and build a strong customer base. The company will also actively participate in any related upcoming sales and customer success conferences to get up-to-date experiences.
+## Motivation
+
+Many of us grew up playing video games and to this day as a hobby. However, there is a long standing stigma that gamers are unfit in nature. All of us value our own health but also enjoy using video games as a means for entertainment. So why not combine the two? The wide array of game types and experiences but make the player work not only their mind but their bodies. We strive to be all inclusive providing various levels of physical interaction and customizability within our games that can be crafted to fit the user’s needs because we know everyone is different. And as gamers we understand that communication between developer and player is vital for a healthy game.
+
+## Summary
+
+Accessibility
+Availability
+Customizability 
+Community Driven
+Communication
+Fun
+
