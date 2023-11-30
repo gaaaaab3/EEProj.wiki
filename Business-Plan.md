@@ -27,7 +27,25 @@ Gabriel Ang majors in Computer Science at CSU East bay. Passionate about video g
 
 ## Strategy
 
-For the next 3 to 5 years our goals will revolve around establishing a dedicated playerbase for future releases of games from our studio. This will be achieved through several different outlets. By our third year in the video game industry we will aim to reach larger audiences through gaming conventions such as E3 in Los Angeles or PAX East in Massachusetts. With the rise of social media as a means for advertisement, TwitchCon will also be a goal as well as connecting with different live streamers on various platforms through sponsorship deals. We will specifically target smaller scale streamers due to costs as well as the audience we are directing our product to. After the release of our first game title under the company, we will track sales throughout the first 3 quarters and aim to improve those sales by at least 25% by the following year. In order to maintain player retention for games another objective will be to regulate game updates on a 6 week cycle, with smaller bug fixes and updates to bridge the time between larger updates. As a game development company our success is fully reliant on our players and their happiness using our product. We expect to maintain high reviews from the general player base but also from game critics.
+### Objective: Increase user count and interest
+Key Result: Increase in player count or website traffic by 25%-50% by year 2.
+
+Measurement: Track traffic through our official website, monitor views on any social media platforms we are involved in, track player count in various game titles we release. Compare these values from the previous year. 
+
+### Objective: Identify ideal advertising methods
+Key Result: Largest growth of user traffic through our various games, websites, and social media accounts.
+
+Measurement: Following specific methods(IE: Youtube, Tiktok, Conventions, etc) track any increases in user traffic through various identifiers and identify the most advantageous method.
+
+### Objective: Increase Profit Margins
+Key Result: Achieve a 25% increase in profits within 3 years.
+
+Measurement: Identify cost changes every year and compare to revenue to find profits for that year. 
+
+### Objective: Establish Positive Player-Company Relationship and Maintain Player Retention
+Key Result: Maintaining an average of 4/5 rating on several rating metrics. 25-50% of players are returning players per patch. Establish a regulated system for player-feedback with active usage.
+
+Measurement: Monitor different review sites and sources such as IGN to identify rating. After every patch, monitor player count and identify the percentage of returning users from before. Implement a streamlined feedback system for users to communicate with developers on problems and feedback.
 
 ## Slogan 
 
