@@ -1,0 +1,11 @@
+## Core Items
+
+
+## Board
+The first tech leader we chose on a board is Lawrence Joseph Ellison. Ellison is an American businessman and entrepreneur who co-founded software company Oracle Corporation. He was Oracle's chief executive officer from 1977 to 2014 and is now its chief technology officer and executive chairman. Since he is a big decision maker in the tech world we want him on our board to implement our company policy and  design budgets and allocate financial resources appropriately to achieve our goals. We believe he also helps us create action plans in emergency situations to ensure the company's profitability and sustainability.
+
+The second tech leader is Sheryl Sandberg. She is one of the world’s most high-profile women in the tech sector. She served as chief operating officer of Facebook. After an economics degree and a stint at Google, she was hired by Facebook in 2008 and later became the first woman on the company’s board. She also founded LeanIn.org, a nonprofit organization that supports women’s empowerment. We chose her because she has the power to motivate women to join our company and make a difference to do better. We believe she has knowledge of business law, which helps to monitor progress towards achieving the objectives and policies of the company.
+
+The third tech leader will be Josh Augustin, who has been the co-founder and chief technology officer of Tempo (a home fitness company) since 2014. Josh was born and raised in the San Francisco Bay Area. He attended Columbia University, where he received a Bachelor of Science in Computer Science. At Columbia, he worked as a researcher in the robotics and computer graphics labs, studying robotic cloth perception and manipulation, among other topics. In 2014, Josh was a software engineering intern at Pixar Animation Studios and was later accepted into startup accelerator Y-Combinator’s prestigious Winter 2015 class along with his co-founder, Moawia Eldeeb. Since he has knowledge and passion about software engineering and in-home fitness systems, he can help our company design the project in an effective way. He also has good experience handling his customers, which will help us implement it in our company.
+
+
