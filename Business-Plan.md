@@ -1,4 +1,4 @@
-# Company Name
+# Into Shape Studios
 
 ## Long Term Vision Statement
 
