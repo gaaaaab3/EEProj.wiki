@@ -16,12 +16,14 @@ Social networks such as Facebook, Twitter, YouTube, and Discord are pillars of t
 
 ## Teams
 
+![](https://cdn.discordapp.com/attachments/1145805073625141350/1179943117890257066/IMG_9909_jpg.jpg?ex=657b9ea9&is=656929a9&hm=b1e8150627449df2f59573d6b13e23506220eaae9119326d76bdd7f71a9eea5c&)
 
 Geren, a Computer Science major at Cal State East Bay, is an undergraduate student with a part-time position as a teacher's assistant for LAUSD. Despite facing time constraints in his final year due to mandatory in-person classes, Geren is committed to both his academic goals and responsibilities along with his fitness goals as a hobby. Known for his enthusiasm and dedication, he is focused on expanding his knowledge and open to new opportunities.
 In his goal to become a Computer Vision Software Engineer, Geren is passionate about contributing to a goal-oriented team and embracing continuous learning within the area of computer science. His journey in technology began at a local community college, where he actively participated in a coding club. There, he collaborated with fellow students on various projects, utilizing coding applications like Python, C++, Java, and MARS, among others.
 Geren's proactive engagement and passion for learning make him prepared for roles in technology and other fields that involve computer science. He remains optimistic about collaborative endeavors and is motivated to contribute effectively to future projects for companies.
 
 ![](https://cdn.discordapp.com/attachments/1145805073625141350/1179940608538849330/BioPhoto.png?ex=657b9c53&is=65692753&hm=9e63ce82dcce59716684a4bbff19926cc0078dab651d2cac63300cc070ae11a0&)
+
 Semahegn is an undergraduate student at California State University East Bay who is studying computer science. Besides this, he is working part time at FedEx, Oakland Hub, in his free time. Now he is in his final year, so he finds himself extremely busy on most days. Semahegn is an eager-to-learn student with a keen interest in the fields of data science and software development. He is willing to learn new tech stacks and work with a goal-oriented team. Prior to joining this university, Semahegn earned a BSc in mechanical engineering from Adama Science and Technology University, Ethiopia, and he has tutored AutoCAD for three years in high school. He was awarded and participated in the science and technology club at the school he taught at. In general, Semahegn is a dedicated and passionate learner who’s always ready to learn about work in technology and other domains, and he is open-minded about helping others.
 
 ![](https://cdn.discordapp.com/attachments/785824520497135639/1179941375500894328/IMG_6991_1.jpg?ex=657b9d0a&is=6569280a&hm=a437cdfa6ec6bce68474cba16a30494cee01b860fc1667f3b7dd44d2cd3a8f1b&)
