@@ -1,4 +1,4 @@
-Our first goal as a means to determine the best avenue for reaching a wider audience would be monitoring the player count number after every sponsored and/or industry related event we participate in. This allows us to see which avenue would be the best for our company to invest in. 
+Increasing user count and interest is a metric we can identify alongside our ideal advertising methods. We will simply monitor the user traffic through our various properties(IE: games, website, social platforms). And compare that with not only previous metrics, but the traffic numbers of differing advertisement mediums. 
 
 Following the initiate game’s release we will be closely monitoring the profit margins per quarter and by simply tracking the profits from the end of the quarter we can monitor to see if we are reaching our goal of 25%
 
